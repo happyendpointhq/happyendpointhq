@@ -85,6 +85,12 @@ the sample and switch to the paid file once your integration works.
 | [happyendpoint-js](https://github.com/happyendpointhq/happyendpoint-js) | TypeScript client |
 | [happyendpoint-cli](https://github.com/happyendpointhq/happyendpoint-cli) | Query property data from the terminal |
 
+### Apify actors (no code)
+
+| Repo | What it is |
+|---|---|
+| [happyendpoint-apify-actors](https://github.com/happyendpointhq/happyendpoint-apify-actors) | All 59 of our ready-to-run Apify scrapers by sector and platform: Redfin, Realtor.com, Houzz, Idealista, IKEA, Sephora, Priceline and more |
+
 ### Curated lists
 
 Research we maintain on the wider data landscape. These include competitors,
